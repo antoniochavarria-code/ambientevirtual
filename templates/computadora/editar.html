@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Editar computadora</title>
+</head>
+<body>
+
+    <form action="/computadora/editar/{{ computadora.0 }}" method="POST">
+
+        <label>Marca:</label>
+        <input type="text" name="ComMarca" value="{{computadora[1]}}" required><br><br>
+
+        <label>Modelo:</label>
+        <input type="text" name="ComModelo" value="{{computadora[2]}}" required><br><br>
+
+        <label>Procesador:</label>
+       
+        <input type="text" name="ComProcesador" value="{{computadora[3]}}" required><br><br>
+
+        <label>Stock:</label>
+        <input type="number" name="ComStock" value="{{computadora[4]}}" required><br><br>
+
+        <label>Descripción:</label><br>
+        <textarea name="ComDescripcion" required>{{computadora[5]}}</textarea><br><br>
+
+        <input type="submit" value="Editar computadora">
+        <a href="/computadora/">Volver</a>
+
+    </form>
+</body>
+</html>
+

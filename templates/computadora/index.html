@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Listado de computadoras</title>
+</head>
+<body>
+
+    <h3>Listado de computadoras</h3>
+
+    <div>
+        <a href="/computadora/agregar">Nueva computadora</a>
+    </div>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Acciones</th>
+                <th>Código</th>
+                <th>Marca</th>
+                <th>Modelo</th>
+                <th>Procesador</th>
+                <th>Stock</th>
+                <th>Descripción</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            {% for computadora in lista_computadoras %}
+            <tr>
+                <td>
+                    <a href="/computadora/editar/{{computadora.0}}">Editar</a>
+                    <a href="/computadora/eliminar/{{computadora.0}}">Eliminar</a>
+                </td>
+                <td>{{computadora.0}}</td>
+                <td>{{computadora.1}}</td>
+                <td>{{computadora.2}}</td>
+                <td>{{computadora.3}}</td>
+                <td>{{computadora.4}}</td>
+                <td>{{computadora.5}}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+</body>
+</html>

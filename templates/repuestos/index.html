@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Listado de repuestos </h3>
+    <div>
+        <a href="/repuestos/agregar">Nuevo repuesto</a>
+    </div>
+    <table>
+        <thead>
+            <th>acciones</th>
+            <th>Codigo</th>
+            <th>Nombre</th>
+            <th>precio</th>
+            <th>costo</th>
+            <th>stock</th>
+            <th>descripcion</th>
+        </thead>
+        <tbody>
+            {% for repuesto in lista_repuestos %}
+                <tr>
+                    <td>
+                        <a href="/repuestos/editar/{{repuesto.0}}">Editar</a>
+                        <a href="/repuestos/eliminar/{{repuesto.0}}">Eliminar</a>
+                    </td>
+                    <td>{{repuesto.0}}</td>
+                    <td>{{repuesto.1}}</td>
+                    <td>{{repuesto.2}}</td>
+                    <td>{{repuesto.3}}</td>
+                    <td>{{repuesto.4}}</td>
+                    <td>{{repuesto.5}}</td>
+                </tr>
+            {% endfor %} 
+        </tbody>
+    </table>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <form action="/repuestos/agregar" method="post">
+        <label>Nombre:</label>
+        <input type="text" name="ProNombre" required>
+
+        <label>Precio:</label>
+        <input type="number" name="ProPrecio" step="0.01" required>
+
+        <label>Costo:</label>
+        <input type="number" name="ProCosto" step="0.01" required>
+
+        <label>Stock:</label>
+        <input type="number" name="ProStock" required>
+
+        <label>Descripción:</label>
+        <input type="text" name="ProDescripcion" required>
+
+        <input type="submit" value="Agregar Repuesto">
+    </form>
+
+    <br>
+    <a href="/repuestos/">Volver</a>
+
+</body>
+</html>

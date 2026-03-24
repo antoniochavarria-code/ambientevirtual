@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/repuestos/editar/{{repuesto.0}}" method="post">
+        <label for="ProNombre">Nombre:</label>
+        <input type="text" name="ProNombre" value="{{repuesto.1}}" required>
+
+        <label for="ProPrecio">Precio:</label>
+        <input type="number" name="ProPrecio" value="{{repuesto.2}}" required>
+
+        <label for="ProCosto">Costo:</label>
+        <input type="number" name="ProCosto" value="{{repuesto.3}}" required>
+
+        <label for="ProStock">Stock:</label>
+        <input type="number" name="ProStock" value="{{repuesto.4}}" required>
+
+        <label for="ProDescripcion">Descripción:</label>
+        <input type="text" name="ProDescripcion" value="{{repuesto.5}}" required>
+
+        <input type="submit" value="Editar Repuesto">
+    </form>
+</body>
+</html>
